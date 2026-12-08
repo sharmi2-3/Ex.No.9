@@ -94,6 +94,7 @@ The background contains colorful flowers, green leaves and warm natural sunlight
 
 
 
+
 ### Step 8: Comparison Report
 
 | Features | Prompt Description | Generated Video |
