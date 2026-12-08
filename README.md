@@ -95,6 +95,12 @@ The background contains colorful flowers, green leaves and warm natural sunlight
 
 
 
+
+https://github.com/user-attachments/assets/977e668e-5e29-4bbb-8e51-6ac0a339fabb
+
+
+
+
 ### Step 8: Comparison Report
 
 | Features | Prompt Description | Generated Video |
